@@ -1,12 +1,12 @@
 # Olist E-Commerce Analysis
 
-Analyzed 100k+ real e-commerce orders from Olist, a Brazilian marketplace, to surface insights on revenue, customer satisfaction, and growth trends.
+Analyzed about 99,000 online orders; found 1-star orders took twice as long to arrive as 5-star orders
 
 ## Key Findings
 
-- Health & Beauty was the top revenue category at $1.26M, followed by Watches & Gifts at $1.2M
-- Delivery time is strongly correlated with customer satisfaction — 1-star reviews averaged 20.8 days to deliver vs 10.2 days for 5-star reviews
-- Order volume grew 20x from early 2017 to late 2018, with a notable spike in November 2017 consistent with Black Friday demand
+- Health & Beauty was the top revenue category at R$1.26M, followed by Watches & Gifts at R$1.21M (item prices, excluding shipping)
+- Slower deliveries went with lower ratings: 1-star orders took 20.8 days to arrive on average, vs 10.2 days for 5-star orders
+- Monthly orders grew about 8x, from 800 in January 2017 to 6,512 in August 2018, with a one-day peak of 1,176 orders on Black Friday (November 24, 2017)
 
 ## Tools
 Python, pandas, SQLite, matplotlib
