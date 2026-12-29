@@ -1,6 +1,6 @@
 # Olist E-Commerce Analysis
 
-Analyzed about 99,000 online orders; found 1-star orders took twice as long to arrive as 5-star orders
+Analyzed about 99,000 real orders from Olist, a Brazilian online marketplace, to look at revenue, customer satisfaction and growth.
 
 ## Key Findings
 
@@ -19,4 +19,3 @@ Download the Olist dataset from Kaggle, place CSVs in `/data`, then run:
 ![Top Categories](charts/top_categories.png)
 ![Delivery vs Reviews](charts/delivery_vs_reviews.png)
 ![Monthly Orders](charts/monthly_orders.png)
-```
